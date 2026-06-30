@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero: Civic Monster Hunters",
+  "description": "An AI-powered hyperlocal civic issue reporting platform with optional gamification, allowing citizens to identify, report, validate, track, and resolve local civic problems.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
